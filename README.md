@@ -40,3 +40,14 @@ Orchestrator
       ├── Dashboard
       ├── Email/SMS
       └── Audit reports
+
+| Module    | Technology              |
+| --------- | ----------------------- |
+| Camera    | OpenCV                  |
+| Vision    | YOLOv8 (Ultralytics)    |
+| Storage   | SQLite                  |
+| Cloud     | Requests/FastAPI client |
+| Dashboard | Streamlit or FastAPI    |
+| Config    | YAML                    |
+| AI        | Qwen Cloud API          |
+| Device    | Jetson Orin Nano        |
